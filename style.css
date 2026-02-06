@@ -1,0 +1,70 @@
+ body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* CRONOMETRU MARE */
+#timer-panel {
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    color: #00eaff;
+    text-shadow: 0 0 20px #00eaff, 0 0 40px #00eaff;
+    pointer-events: none;
+}
+
+/* CASETE SCRAMBLE */
+#letters-container {
+    position: absolute;
+    top: 120px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.letter-box {
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* PANOU MIC SUB CASETE — LIPIT SUB ELE */
+#info-panel {
+    position: absolute;
+    top: 200px; /* NU schimbăm poziția */
+    left: 50%;
+    transform: translateX(-50%); /* îl ținem centrat */
+
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffffff;
+
+    /* Glow puternic, vizibil */
+    text-shadow:
+        0 0 10px #fff,
+        0 0 20px #fff,
+        0 0 30px #fff;
+
+    /* FUNDAL MIC, DOAR ÎN JURUL TEXTULUI */
+    background: rgba(0, 0, 0, 0.55);
+    padding: 8px 18px;
+    border-radius: 12px;
+    display: inline-block; /* FUNDALUL SE MULEAZĂ PE TEXT */
+
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+} 
